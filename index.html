@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>슈퍼콜라겐 | 가상 쇼핑몰 목업 (포트폴리오)</title>
+<style>
+/* SEED Design 토큰 참고 (github.com/daangn/seed-design). 브랜드 색만 #FF7FB6으로 교체 */
+:root{--brand:#ff7fb6;--brand-pressed:#f76aa6;--brand-weak:#fff0f6;--layer:#fff;--fill:#f7f8f9;--neutral-weak:#f3f4f5;--stroke:#dcdee3;--fg:#1a1c20;--muted:#555d6d;--r2:8px;--r3:12px;--full:9999px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:400 16px/1.5 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",Roboto,sans-serif;color:var(--fg);background:var(--layer)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 16px}
+.notice{background:var(--fill);color:var(--muted);text-align:center;font-size:12px;padding:8px}
+header{border-bottom:1px solid var(--stroke)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:64px}
+.logo{font-size:20px;font-weight:700}
+.search{flex:1;max-width:360px;background:var(--neutral-weak);border-radius:var(--full);padding:10px 16px;color:var(--muted);font-size:14px}
+nav{display:flex;gap:24px;padding:12px 0;font-size:16px;font-weight:700}
+.crumb{font-size:12px;color:var(--muted);padding:12px 0}
+.top{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding-bottom:40px}
+.photo{aspect-ratio:1;background:var(--brand-weak);border-radius:var(--r3);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.brand{display:inline-block;background:var(--brand-weak);border-radius:var(--r2);padding:4px 8px;font-size:12px;font-weight:700}
+h1{font-size:22px;font-weight:700;line-height:1.4;margin:12px 0}
+.price{font-size:26px;font-weight:700}
+.price small{font-size:12px;color:var(--muted);font-weight:400;margin-left:8px}
+dl{display:grid;grid-template-columns:90px 1fr;gap:8px;font-size:14px;background:var(--fill);border-radius:var(--r3);margin-top:16px;padding:16px}
+dt{color:var(--muted)}
+select{width:100%;height:52px;margin:16px 0 12px;padding:0 16px;border:1px solid var(--stroke);border-radius:var(--r3);background:var(--layer);color:var(--fg);font:400 14px inherit}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+button{height:52px;font:700 16px -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;cursor:pointer;border:0;border-radius:var(--r3);background:var(--neutral-weak);color:var(--fg)}
+button.buy{background:var(--brand);color:var(--fg)}
+button.buy:active{background:var(--brand-pressed)}
+.tabs{position:sticky;top:0;background:var(--layer);display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--stroke)}
+.tabs span{text-align:center;padding:14px 0;font-size:16px;font-weight:700;color:var(--muted)}
+.tabs span:first-child{color:var(--fg);box-shadow:inset 0 -3px var(--brand)}
+.detail{display:block;width:100%;max-width:750px;margin:24px auto}
+.missing{padding:48px 16px;text-align:center;font-size:14px;color:var(--muted)}
+footer{background:var(--fill);padding:24px 16px;text-align:center;font-size:12px;color:var(--muted);line-height:1.8}
+@media(max-width:700px){.top{grid-template-columns:1fr;gap:16px}nav,.search{display:none}.detail{margin:0 auto}}
+</style>
+</head>
+<body>
+<div class="notice">포트폴리오용 가상 쇼핑몰 목업입니다. 실제 판매 페이지가 아닙니다.</div>
+<header><div class="wrap"><div class="logo">SUPER COLLAGEN</div><div class="search">검색어를 입력해 주세요</div></div></header>
+<div class="wrap">
+  <nav><span>카테고리</span><span>랭킹</span><span>기획전</span><span>신상품</span></nav>
+  <div class="crumb">홈 &gt; 건강식품 &gt; 이너뷰티 &gt; 콜라겐</div>
+  <section class="top">
+    <div class="photo"><img alt="슈퍼콜라겐 대표 이미지" data-names="thumb.jpg,thumb@2x.jpg,thumb.png,thumb@2x.png" data-msg="thumb 이미지를 넣어주세요"></div>
+    <div>
+      <div class="brand">SUPER COLLAGEN</div>
+      <h1>슈퍼콜라겐 액상형 앰플 믹스베리맛</h1>
+      <div class="price">35,000원<small>예시 가격</small></div>
+      <dl><dt>제형</dt><dd>액상형 앰플</dd></dl>
+      <select aria-label="옵션"><option>옵션을 선택해 주세요</option><option>슈퍼콜라겐 (액상형)</option><option>슈퍼콜라겐 케라핏 (스틱형)</option></select>
+      <div class="btns"><button type="button">장바구니</button><button type="button" class="buy">바로구매</button></div>
+    </div>
+  </section>
+  <div class="tabs"><span>상세정보</span><span>리뷰</span><span>Q&amp;A</span></div>
+  <img class="detail" alt="슈퍼콜라겐 상세페이지" data-names="detail.jpg,detail@2x.jpg,detail.png,detail@2x.png,detail.jpeg,detail.jpg.jpg" data-msg="detail 이미지를 같은 폴더에 넣어주세요">
+</div>
+<footer>이 화면은 실제 쇼핑몰이 아닌 목업입니다.<br>개인 포트폴리오용으로 제작한 화면이며 구매할 수 없습니다.</footer>
+<script>
+document.querySelectorAll('img[data-names]').forEach(function(img){
+  var names=img.dataset.names.split(',');
+  img.onerror=function(){
+    if(names.length){img.src=names.shift();return}
+    var p=document.createElement('p');p.className='missing';p.textContent=img.dataset.msg;img.replaceWith(p);
+  };
+  img.src=names.shift();
+});
+document.querySelectorAll('button').forEach(function(b){
+  b.onclick=function(){alert('포트폴리오용 목업이라 구매 기능은 없어요.')};
+});
+</script>
+</body>
+</html>
